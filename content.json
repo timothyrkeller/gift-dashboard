@@ -1,1 +1,118 @@
-{"family":[{"date":"2026-12-29","label":"Ella · JV Basketball","text":"Ella (JV) vs Columbia Christian — home · 11:00 AM"},{"date":"2026-12-30","label":"Ella · JV Basketball","text":"Ella (JV) vs Yamhill-Carlton — home · 12:30 PM"},{"date":"2026-12-31","label":"Ella · Team Service","text":"Ella with her team — Sunshine Division volunteering · 10:00 AM–12:00 PM"},{"date":"2027-01-02","label":"Ella · JV Basketball","text":"Ella (JV) vs St. Stephen's Academy — at Sunset Church · 12:00 PM"},{"date":"2027-01-07","label":"Ella · JV Basketball","text":"Ella (JV) vs Stanfield · 3:00 PM"},{"date":"2027-01-08","label":"Ella · JV Basketball","text":"Ella (JV) vs Catlin Gabel · 4:30 PM"},{"date":"2027-01-09","label":"Ella · JV Basketball","text":"Ella (JV) vs Knappa · 1:30 PM"},{"date":"2027-01-12","label":"Ella · JV Basketball","text":"Ella (JV) vs Riverside · 4:00 PM"},{"date":"2027-01-14","label":"Ella · JV Basketball","text":"Ella (JV) vs Tualatin Valley Academy · 3:00 PM"},{"date":"2027-01-19","label":"Ella · JV Basketball","text":"Ella (JV) vs De La Salle North Catholic · 3:00 PM"},{"date":"2027-01-21","label":"Ella · JV Basketball","text":"Ella (JV) vs Amity · 4:30 PM"},{"date":"2027-01-23","label":"Ella · JV Basketball","text":"Ella (JV) vs Pendleton · 2:00 PM"},{"date":"2027-01-26","label":"Ella · JV Basketball","text":"Ella (JV) vs Riverdale · 4:30 PM"},{"date":"2027-01-28","label":"Ella · JV Basketball","text":"Ella (JV) vs Riverside · 3:00 PM"},{"date":"2027-02-04","label":"Ella · JV Basketball","text":"Ella (JV) vs De La Salle North Catholic · 3:00 PM"},{"date":"2027-02-09","label":"Ella · JV Basketball","text":"Ella (JV) vs Yamhill-Carlton · 4:30 PM"},{"date":"2027-02-11","label":"Ella · JV Basketball","text":"Ella (JV) vs Riverdale · 3:00 PM"}],"lat":45.52,"lon":-122.68,"placeName":"Portland, OR","teams":[{"abbr":"sea","league":"nfl","name":"Seattle Seahawks","sport":"football","teamId":"26"},{"abbr":"sea","league":"mlb","name":"Seattle Mariners","sport":"baseball","teamId":"12"},{"abbr":"por","league":"nba","name":"Portland Trail Blazers","sport":"basketball","teamId":"22"},{"abbr":"gonz","league":"mens-college-basketball","name":"Gonzaga Bulldogs","sport":"basketball","teamId":"2250"}],"version":4}
+{
+ "family": [
+  {
+   "date": "2026-12-29",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Columbia Christian — home · 11:00 AM"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Yamhill-Carlton — home · 12:30 PM"
+  },
+  {
+   "date": "2027-01-02",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs St. Stephen's Academy — at Sunset Church · 12:00 PM"
+  },
+  {
+   "date": "2027-01-07",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Stanfield · 3:00 PM"
+  },
+  {
+   "date": "2027-01-08",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Catlin Gabel · 4:30 PM"
+  },
+  {
+   "date": "2027-01-09",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Knappa · 1:30 PM"
+  },
+  {
+   "date": "2027-01-12",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Riverside · 4:00 PM"
+  },
+  {
+   "date": "2027-01-14",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Tualatin Valley Academy · 3:00 PM"
+  },
+  {
+   "date": "2027-01-19",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs De La Salle North Catholic · 3:00 PM"
+  },
+  {
+   "date": "2027-01-21",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Amity · 4:30 PM"
+  },
+  {
+   "date": "2027-01-23",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Pendleton · 2:00 PM"
+  },
+  {
+   "date": "2027-01-26",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Riverdale · 4:30 PM"
+  },
+  {
+   "date": "2027-01-28",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Riverside · 3:00 PM"
+  },
+  {
+   "date": "2027-02-04",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs De La Salle North Catholic · 3:00 PM"
+  },
+  {
+   "date": "2027-02-09",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Yamhill-Carlton · 4:30 PM"
+  },
+  {
+   "date": "2027-02-11",
+   "label": "Ella · JV Basketball",
+   "text": "Ella (JV) vs Riverdale · 3:00 PM"
+  }
+ ],
+ "lat": 45.52,
+ "lon": -122.68,
+ "placeName": "Portland, OR",
+ "teams": [
+  {
+   "abbr": "sea",
+   "league": "nfl",
+   "name": "Seattle Seahawks",
+   "sport": "football",
+   "teamId": "26"
+  },
+  {
+   "abbr": "sea",
+   "league": "mlb",
+   "name": "Seattle Mariners",
+   "sport": "baseball",
+   "teamId": "12"
+  },
+  {
+   "abbr": "por",
+   "league": "nba",
+   "name": "Portland Trail Blazers",
+   "sport": "basketball",
+   "teamId": "22"
+  },
+  {
+   "abbr": "gonz",
+   "league": "mens-college-basketball",
+   "name": "Gonzaga Bulldogs",
+   "sport": "basketball",
+   "teamId": "2250"
+  }
+ ],
+ "version": 5
+}
